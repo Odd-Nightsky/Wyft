@@ -103,8 +103,7 @@ function W.IsCreator(nameOrKey)
 	if k == me then return true end
 	return type(W.OnFounderRuleset) == "function" and W.OnFounderRuleset() == true
 end
-W.MIN_PRICE = 0      -- 50s: the lowest fare on the network (drivers' time is worth it).
-                        -- Riders never see a driver beaconing less; drivers can't set less.
+W.MIN_PRICE = 0      -- 0c: used to be 50s on upstream. listings below this amount can't be created and won't be displayed.
 W.TIMEGOLD_ON = true     -- 2.7.0: "time is gold" (W.OwnWay): fly-or-summon from the flight paths this character has; false = the old lines
 W.SCROLL_HOP_ON = false -- 2.6.1: Scroll of Liminal Passage hop route switch (anti-abuse protection is on by default)
 W.RINGS_ON = true       -- 2.6.4: first-hand rings (Net.Rings and the Ring* files); a developer switch, no setting, no command, no saved value
